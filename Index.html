@@ -180,7 +180,7 @@ footer{margin-top:40px;border-top:1px solid var(--border);background:var(--surfa
         <div class="t1">Acid–Base &amp; Fluids Sandbox</div>
         <div class="t2">Traditional, base excess and Stewart (SID) approaches · IV fluids · simulators</div>
       </div>
-      <button class="theme-btn" id="theme-btn" type="button" aria-label="Change colour theme">Theme: auto</button>
+      <button class="theme-btn" id="theme-btn" type="button" title="Change colour theme">Theme: auto</button>
     </div>
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#overview">Overview</a>
@@ -232,7 +232,7 @@ footer{margin-top:40px;border-top:1px solid var(--border);background:var(--surfa
 1 kPa = 7.50 mmHg      ·      6.1 = pKa′ of the CO₂/HCO₃⁻ system in plasma at 37 °C</div>
     <p>The equation shows that pH depends on the <em>ratio</em> of bicarbonate to dissolved CO₂. Use it to check internal consistency: if the HCO₃⁻ calculated from pH and PCO₂ differs markedly from the reported value, suspect a transcription error or non-simultaneous samples. (Analysers <em>calculate</em> HCO₃⁻ from measured pH and PCO₂, whereas the laboratory "bicarbonate" is usually measured total CO₂, which runs about 1–2 mmol/L higher.)</p>
     <h4>Commonly used adult reference values (arterial)</h4>
-    <div class="table-wrap"><table>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see more"><table>
       <tr><th>Variable</th><th>Typical range</th><th>Notes</th></tr>
       <tr><td>pH</td><td>7.35–7.45</td><td>[H⁺] ≈ 35–45 nmol/L</td></tr>
       <tr><td>PaCO₂</td><td>4.7–6.0 kPa (35–45 mmHg)</td><td></td></tr>
@@ -278,7 +278,7 @@ This site uses normal albumin = 40 g/L:   corrected AG = AG + 0.25 × (40 − al
     <div class="formula"><b>Delta ratio</b> = (AG − normal AG) ÷ (normal HCO₃⁻ − measured HCO₃⁻)  =  (AG − 12) ÷ (24 − HCO₃⁻)
 <b>Delta gap</b>   = (AG − 12) − (24 − HCO₃⁻)          (same information expressed as a difference)</div>
     <p>In a pure HAGMA, each mmol/L of acid anion added should lower HCO₃⁻ by roughly one mmol/L, so the ratio should be about 1–2. Use the albumin-corrected AG.</p>
-    <div class="table-wrap"><table>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see more"><table>
       <tr><th>Delta ratio</th><th>Commonly taught interpretation</th></tr>
       <tr><td>&lt; 0.4</td><td>Hyperchloraemic normal-AG acidosis</td></tr>
       <tr><td>0.4–0.8</td><td>Combined HAGMA and NAGMA (note: the ratio is often &lt; 1 in acidosis of renal failure)</td></tr>
@@ -291,7 +291,7 @@ This site uses normal albumin = 40 g/L:   corrected AG = AG + 0.25 × (40 − al
   <div class="card">
     <h3>Expected compensation</h3>
     <p>Compensation returns pH <em>towards</em> normal but rarely to normal (chronic respiratory alkalosis is the usual exception). A value outside the predicted range implies a second primary disorder. Rules below are the widely used "Boston" approximations (Albert, Dell &amp; Winters 1967; Narins &amp; Emmett 1980; Berend et al. 2014), written for PaCO₂ in mmHg with kPa equivalents.</p>
-    <div class="table-wrap"><table>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see more"><table>
       <tr><th>Primary disorder</th><th>Expected compensation</th><th>In kPa</th></tr>
       <tr><td>Metabolic acidosis</td><td><strong>Winter's formula:</strong> expected PaCO₂ = 1.5 × [HCO₃⁻] + 8 (± 2) mmHg</td><td>÷ 7.5 → e.g. HCO₃⁻ 10 → 23 ± 2 mmHg ≈ 3.1 (2.8–3.3) kPa</td></tr>
       <tr><td>Metabolic alkalosis</td><td>Expected PaCO₂ ≈ 0.7 × [HCO₃⁻] + 20 (± 5) mmHg <br><span class="small muted">(equivalently, PaCO₂ rises ≈ 0.7 mmHg per 1 mmol/L rise in HCO₃⁻). Hypoventilation is limited by hypoxaemia; sources differ on the upper limit.</span></td><td>e.g. HCO₃⁻ 36 → 45 ± 5 mmHg ≈ 6.0 (5.4–6.7) kPa</td></tr>
@@ -390,7 +390,7 @@ SIG  = 43.8 − 20.6                                          ≈ 23 mEq/L  → 
 
   <div class="card">
     <h3>Stewart classification of metabolic disturbances</h3>
-    <div class="table-wrap"><table>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see more"><table>
       <tr><th>Mechanism</th><th>Acidosis</th><th>Alkalosis</th></tr>
       <tr><td>SID — water excess/deficit (dilutes or concentrates Na⁺ relative to the SID)</td><td>Water excess (dilutional, ↓Na⁺)</td><td>Water deficit (contraction, ↑Na⁺)</td></tr>
       <tr><td>SID — chloride</td><td>Chloride excess (↑Cl⁻: saline, diarrhoea, RTA)</td><td>Chloride deficit (↓Cl⁻: vomiting, diuretics)</td></tr>
@@ -410,7 +410,7 @@ SIG  = 43.8 − 20.6                                          ≈ 23 mEq/L  → 
 
   <div class="card">
     <h3>Compartments (70 kg adult, approximate)</h3>
-    <div class="table-wrap"><table>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see more"><table>
       <tr><th>Compartment</th><th>Fraction</th><th class="num">Volume</th></tr>
       <tr><td>Total body water</td><td>≈ 60% of body weight (lower in women, older people and obesity, ≈ 50%)</td><td class="num">≈ 42 L</td></tr>
       <tr><td>Intracellular fluid (ICF)</td><td>≈ ⅔ of total body water</td><td class="num">≈ 28 L</td></tr>
@@ -430,7 +430,7 @@ SIG  = 43.8 − 20.6                                          ≈ 23 mEq/L  → 
       <li><strong>Human albumin solution 4.5%</strong> is approximately iso-oncotic: in the idealised model it initially stays largely intravascular. In practice the benefit is smaller — in the SAFE trial the ratio of albumin to saline volume given was approximately 1:1.4, not the 1:4 the simple model predicts (Finfer et al. 2004).</li>
       <li><strong>Human albumin solution 20%</strong> is hyperoncotic: it draws interstitial water into the plasma, so the plasma volume expansion exceeds the volume infused (the magnitude depends on interstitial hydration and capillary integrity).</li>
     </ul>
-    <div class="table-wrap"><table>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see more"><table>
       <tr><th>1 L of…</th><th class="num">Plasma</th><th class="num">Interstitial</th><th class="num">Intracellular</th></tr>
       <tr><td>0.9% sodium chloride</td><td class="num">≈ 250 mL</td><td class="num">≈ 750 mL</td><td class="num">≈ 0</td></tr>
       <tr><td>Hartmann's / Plasma-Lyte 148</td><td class="num">≈ 250 mL</td><td class="num">≈ 700–750 mL</td><td class="num">small (Hartmann's)</td></tr>
@@ -449,7 +449,7 @@ SIG  = 43.8 − 20.6                                          ≈ 23 mEq/L  → 
 
   <div class="card">
     <h3>Composition of UK intravenous fluids (per litre)</h3>
-    <div class="table-wrap"><table id="fluid-table">
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see more"><table id="fluid-table">
       <tr><th>Fluid</th><th class="num">Na⁺</th><th class="num">K⁺</th><th class="num">Cl⁻</th><th class="num">Ca²⁺</th><th class="num">Mg²⁺</th><th>Buffer / other</th><th class="num">Osmolarity*</th><th class="num">In vivo SID†</th></tr>
       <tr><td>Plasma (for comparison)</td><td class="num">135–145</td><td class="num">3.5–5.3</td><td class="num">95–108</td><td class="num">2.2–2.6 (total)</td><td class="num">0.7–1.0</td><td>HCO₃⁻ 22–26; albumin 35–50 g/L</td><td class="num">275–295 mOsm/kg</td><td class="num">≈ 40–42</td></tr>
       <tr><td>Sodium chloride 0.9%</td><td class="num">154</td><td class="num">0</td><td class="num">154</td><td class="num">0</td><td class="num">0</td><td>—</td><td class="num">308</td><td class="num"><strong>0</strong></td></tr>
@@ -560,7 +560,7 @@ SIG  = 43.8 − 20.6                                          ≈ 23 mEq/L  → 
       </div>
       <div class="svg-box" style="margin-top:12px"><svg id="comp-chart" viewBox="0 0 640 360" role="img" aria-label="Predicted pH against volume infused"></svg></div>
       <p class="small muted">Predicted pH as each fluid is added to a 70 kg adult's extracellular fluid (same model as the Stewart simulator: PaCO₂ fixed at 5.3 kPa, no renal compensation, organic anions metabolised). Note how a fluid with SID ≈ 24 keeps pH almost constant, as Morgan et al. showed: the "neutral" SID is about the plasma bicarbonate, not the plasma SID of ≈ 40, because infusion also dilutes albumin.</p>
-      <div class="table-wrap"><table id="comp-table"></table></div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see more"><table id="comp-table"></table></div>
     </div>
   </div>
 
@@ -1359,7 +1359,7 @@ function runCalculator() {
     return out;
   }
   $("calc-out").innerHTML = `<h3 style="margin-top:0">Results</h3>
-    <div class="table-wrap"><table class="result-table">${out.rows.map(r => `<tr data-key="${r[2]}"><td><strong>${r[0]}</strong></td><td>${r[1]}</td></tr>`).join("")}</table></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see more"><table class="result-table">${out.rows.map(r => `<tr data-key="${r[2]}"><td><strong>${r[0]}</strong></td><td>${r[1]}</td></tr>`).join("")}</table></div>
     ${out.notes.length ? `<p class="small muted">${out.notes.join(" ")}</p>` : ""}
     <p class="small muted">Educational aid only. Uses the formulas and assumptions described on this page.</p>`;
   return out;
